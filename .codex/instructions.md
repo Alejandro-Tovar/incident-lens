@@ -7,6 +7,7 @@ Read these files before making project changes:
 3. `docs/ROADMAP.md`
 4. `docs/CODEX_WORKFLOW.md`
 5. `docs/DECISION_LOG.md`
+6. Latest note in `docs/sessions/`
 
 ## Project Rules
 
@@ -17,6 +18,7 @@ Read these files before making project changes:
 - Treat AI providers as external systems behind ports and adapters.
 - Do not add infrastructure tools without documenting the reason.
 - Update docs when architecture or roadmap decisions change.
+- Update `docs/sessions/` after meaningful work so another agent can resume.
 
 ## Learning Rule
 

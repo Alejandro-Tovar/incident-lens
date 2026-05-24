@@ -32,6 +32,7 @@ Later additions may include Redis, messaging, observability, auth, frontend, and
 .codex/        Project instructions for AI coding agents.
 backend/       Backend application workspace.
 docs/          Project decisions, architecture, roadmap, and AI workflow.
+docs/sessions/ Session notes for continuity across agents and chats.
 docker/        Local infrastructure files later.
 http/          API request examples later.
 ```

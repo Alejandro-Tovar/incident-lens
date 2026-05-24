@@ -11,6 +11,7 @@ Read these files first:
 3. `docs/ROADMAP.md`
 4. `docs/DECISION_LOG.md`
 5. `docs/GLOSSARY.md`
+6. Latest file in `docs/sessions/`
 
 ## Working Rules
 
@@ -20,6 +21,7 @@ Read these files first:
 - Do not add tools without a clear reason.
 - Add tests with each behavior change.
 - Keep AI provider logic behind ports.
+- Update `docs/sessions/` after each meaningful session.
 
 ## Prompt Pattern
 
@@ -36,6 +38,22 @@ Read the project docs first. Implement the next roadmap item while preserving th
 - Are external systems behind ports?
 - Are tests focused on behavior?
 - Did docs need an update?
+- Did the session note need an update?
+
+## Session Continuity Rule
+
+At the end of each meaningful session, create or update a note in `docs/sessions/`.
+
+The note should make it possible for another agent to continue without chat history.
+
+Include:
+
+- Session goal.
+- Completed work.
+- Decisions made.
+- Current git state.
+- Next steps.
+- Context for the next agent.
 
 ## Milestone Learning Recap Rule
 
